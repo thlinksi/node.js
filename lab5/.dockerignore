@@ -1,0 +1,12 @@
+node_modules
+dist
+coverage
+.git
+.gitignore
+.env
+.env.example
+tests
+jest.config.js
+Dockerfile
+.dockerignore
+compose.yaml
